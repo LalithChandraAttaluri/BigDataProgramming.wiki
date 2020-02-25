@@ -86,11 +86,17 @@ The next step is to load the data into tables from the downloaded text files. Th
 ### Query 1:
 In this query we will list all movies with genre of movie is “Action” and “Drama”. The command and the output is:
 
+![](https://github.com/LalithChandraAttaluri/BigDataProgramming/blob/master/ICP4/Documentation/ICP4_3.1.PNG)
+
 ### Query 2:
 In this query we will list movie ids of all movies with rating equal to 5.
 
+![](https://github.com/LalithChandraAttaluri/BigDataProgramming/blob/master/ICP4/Documentation/ICP4_3.2.png)
+
 ### Query 3:
 In this query we will list top 11 average rated "Action" movies with descending order of rating.
+
+![](https://github.com/LalithChandraAttaluri/BigDataProgramming/blob/master/ICP4/Documentation/ICP4_3.3.png)
 
 
 
