@@ -1,4 +1,4 @@
-# In Class Programming 3 for Spark
+# In Class Programming 4 for Spark
 ## Objective:
 1. Spark Streaming using Log File Generator: Spark Streaming using log file generator.
 2. Spark Streaming for TCP Socket: Write a spark word count program of Spark Streaming received from a data server listening on a TCP socket.
